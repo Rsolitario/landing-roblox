@@ -1,0 +1,211 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>DevLog: Mi Juego de Roblox</title>
+    <!-- Iconos (FontAwesome) -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <!-- Fuentes (Google Fonts) -->
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;700&family=Press+Start+2P&display=swap" rel="stylesheet">
+    
+    <style>
+        :root {
+            --bg-color: #0d1117; /* Fondo estilo GitHub Dark */
+            --card-bg: #161b22;
+            --text-main: #e6edf3;
+            --text-sec: #8b949e;
+            --accent: #58a6ff; /* Azul estilo link */
+            --telegram: #0088cc;
+            --roblox: #ff3c3c; /* Rojo sutil referencia a Roblox antigua o acción */
+        }
+
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'Inter', sans-serif;
+            background-color: var(--bg-color);
+            color: var(--text-main);
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            min-height: 100vh;
+            padding: 20px;
+            background-image: radial-gradient(circle at top right, #1f242c 0%, transparent 40%);
+        }
+
+        .container {
+            max-width: 600px;
+            width: 100%;
+            text-align: center;
+        }
+
+        /* Header con efecto Gamer */
+        .game-title {
+            font-family: 'Press Start 2P', cursive; /* Fuente pixelada */
+            font-size: 1.5rem;
+            color: var(--accent);
+            margin-bottom: 10px;
+            line-height: 1.5;
+            text-shadow: 0 0 10px rgba(88, 166, 255, 0.3);
+        }
+
+        .subtitle {
+            color: var(--text-sec);
+            font-size: 1.1rem;
+            margin-bottom: 40px;
+        }
+
+        /* Tarjeta principal */
+        .card {
+            background-color: var(--card-bg);
+            border: 1px solid #30363d;
+            border-radius: 15px;
+            padding: 40px 30px;
+            box-shadow: 0 10px 30px rgba(0,0,0,0.5);
+        }
+
+        .avatar-placeholder {
+            width: 150px;
+            height: 150px;
+            background-color: #21262d;
+            border-radius: 50%;
+            margin: 0 auto 20px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 3rem;
+            border: 3px solid var(--accent);
+            background-image: url("https://tr.rbxcdn.com/30DAY-AvatarHeadshot-705EEB272C3B373A2AA229FC35A48BDC-Png/150/150/AvatarHeadshot/Webp/noFilter");
+        }
+
+        /* Lista de beneficios */
+        .benefits {
+            list-style: none;
+            text-align: left;
+            margin: 30px 0;
+        }
+
+        .benefits li {
+            margin-bottom: 15px;
+            display: flex;
+            align-items: flex-start;
+            color: var(--text-main);
+        }
+
+        .benefits i {
+            color: var(--accent);
+            margin-right: 15px;
+            margin-top: 4px;
+        }
+
+        /* Botón de Discord */
+        .btn-discord {
+            display: inline-block;
+            width: 100%;
+            padding: 15px;
+            background-color: var(--telegram);
+            color: white;
+            text-decoration: none;
+            font-weight: bold;
+            border-radius: 8px;
+            font-size: 1.1rem;
+            transition: transform 0.2s, box-shadow 0.2s;
+            border: none;
+            cursor: pointer;
+        }
+
+        .btn-discord:hover {
+            transform: translateY(-3px);
+            box-shadow: 0 5px 15px rgba(0, 136, 204, 0.4);
+            background-color: #007ebd;
+        }
+
+        /* Footer */
+        .footer {
+            margin-top: 30px;
+            font-size: 0.8rem;
+            color: var(--text-sec);
+        }
+
+        .footer a {
+            color: var(--accent);
+            text-decoration: none;
+        }
+
+        /* Animación suave de entrada */
+        .fade-in {
+            animation: fadeIn 1s ease-in;
+        }
+
+        @keyframes fadeIn {
+            from { opacity: 0; transform: translateY(20px); }
+            to { opacity: 1; transform: translateY(0); }
+        }
+    </style>
+</head>
+<body>
+
+    <div class="container fade-in">
+        
+        <!-- Título del Juego -->
+        <h1 class="game-title">PROJECT: ROBLOX DEV</h1>
+        <p class="subtitle">Únete al detrás de escenas del desarrollo</p>
+
+        <div class="card">
+            <!-- Ícono o Logo (Cámbialo por tu imagen si quieres) -->
+            <div class="avatar-placeholder">
+                <i class="fa-brands fa-roblox"></i>
+                
+            </div>
+
+            <h2>¡Te invito a mi canal!</h2>
+            <p style="color: var(--text-sec); margin-top: 10px;">
+                Estoy construyendo un nuevo juego en Roblox y quiero crear una comunidad activa de desarrolladores y jugadores.
+            </p>
+
+            <!-- Lista de lo que encontrarán -->
+            <ul class="benefits">
+                <li>
+                    <i class="fa-solid fa-newspaper"></i>
+                    <div>
+                        <strong>DevLogs Exclusivos</strong>
+                        <br><small>Mira los avances antes que nadie.</small>
+                    </div>
+                </li>
+                <li>
+                    <i class="fa-solid fa-comments"></i>
+                    <div>
+                        <strong>Feedback Directo</strong>
+                        <br><small>Tu opinión moldea las actualizaciones.</small>
+                    </div>
+                </li>
+                <li>
+                    <i class="fa-solid fa-handshake"></i>
+                    <div>
+                        <strong>Colaboración</strong>
+                        <br><small>Busco scripters, builders y testers.</small>
+                    </div>
+                </li>
+            </ul>
+
+            <!-- BOTÓN DE ACCIÓN -->
+            <!-- IMPORTANTE: CAMBIA EL LINK DE ABAJO POR EL DE TU CANAL DE DISCORD -->
+            <a href="https://discord.gg/8nTfE4F2" target="_blank" class="btn-discord">
+                <i class="fa-brands fa-discord"></i> Unirme al Canal de Discord
+            </a>
+        </div>
+
+        <div class="footer">
+            <p>© 2024 Creado por <a href="https://github.com/TU_USUARIO">Rafael Solitario</a></p>
+        </div>
+    </div>
+
+    
+
+</body>
+</html>
